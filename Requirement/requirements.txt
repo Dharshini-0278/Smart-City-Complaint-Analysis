@@ -1,0 +1,12 @@
+Project Requirements
+
+Software:
+- Power BI Desktop
+- Microsoft Excel
+
+Technologies:
+- Power Query
+- DAX (Data Analysis Expressions)
+
+Dataset Format:
+- CSV / Excel (.xlsx)
